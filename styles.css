@@ -1,2 +1,35 @@
 /*  your css code here. If applicable */
+.star {
+  width: 0;
+  height: 0;
+  border-bottom: 100px solid yellow;
+  border-left: 50px solid transparent;
+  border-right: 50px solid transparent;
+  position: relative;
+}
 
+.star:before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: -50px;
+  width: 0;
+  height: 0;
+  border-bottom: 100px solid yellow;
+  border-left: 50px solid transparent;
+  border-right: 50px solid transparent;
+  transform: rotate(72deg);
+}
+
+.star:after {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: -50px;
+  width: 0;
+  height: 0;
+  border-bottom: 100px solid yellow;
+  border-left: 50px solid transparent;
+  border-right: 50px solid transparent;
+  transform: rotate(-72deg);
+}
